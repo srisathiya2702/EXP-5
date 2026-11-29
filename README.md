@@ -105,7 +105,7 @@ Build the Zener regulator circuit in Proteus using the 1N4735A, the series resis
 | 5 |14.0|10.1|
 | 6 |15.0|10.1|
 
-### B. Load regulation (Vin = 10V, constant; VNL = 5.6 V)
+### B. Load regulation (Vin = 10V, constant; VNL = 9.96 V)
 
 | S. No. | Load resistance RL (Ω) | Output voltage Vo (V) |
 |:---:|:---:|:---:|
